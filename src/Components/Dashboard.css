@@ -1,0 +1,229 @@
+/* Dashboard Container */
+.dashboard-container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #a8e6cf, #dcedc1);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.link {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2c6e49;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.link:hover {
+  color: #004d3c;
+}
+
+/* Level Badge Container */
+.level-badge-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.level-badge-card {
+  background-color: white;
+  border: 4px solid #4caf50;
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Badge */
+.badge {
+  font-size: 30px;  /* Adjusted for better balance */
+  margin-bottom: 15px;
+  color: #4caf50;
+}
+
+/* Level Heading */
+.level-heading {
+  font-size: 28px;
+  font-weight: bold;
+  color: #388e3c;
+}
+
+/* Level Description */
+.level {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1976d2;
+  margin-bottom: 10px;
+}
+
+/* Level Description */
+.level-description {
+  font-size: 14px;
+  color: #757575;
+  font-style: italic;
+}
+
+/* Points Counter */
+.points-counter {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.eco-points {
+  font-size: 24px;  /* Adjusted font size for better balance */
+  font-weight: bold;
+  color: #388e3c;
+  background-color: white;
+  padding: 8px 16px;
+  border-radius: 25px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.eco-points-quote {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #9e9e9e;
+  font-style: italic;
+}
+
+/* Profile Info Card */
+.profile-info-card {
+  background-color: white;
+  border-radius: 15px;
+  padding: 20px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+/* Profile Heading */
+.profile-heading {
+  font-size: 24px;
+  font-weight: bold;
+  color: #388e3c;
+  margin-bottom: 20px;
+}
+
+/* Certificate Section */
+.certificate-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px;
+  background-color: #f4f4f9; /* Light background for the certificate section */
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Certificate Content */
+.certificate-content {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 80%; /* Ensures it’s not too wide */
+  max-width: 800px; /* Restricts the max width */
+}
+
+/* Certificate Title */
+.certificate-title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #4CAF50;
+  margin-bottom: 20px;
+}
+
+.certificate-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 10px 0;
+  font-family: 'Arial', sans-serif;
+}
+
+.certificate-content h3 {
+  font-size: 24px;
+  color: #333;
+  margin: 20px 0;
+  font-weight: 600;
+}
+
+.certificate-footer {
+  font-size: 16px;
+  color: #555;
+  margin-top: 30px;
+}
+
+/* Download Button */
+.download-button {
+  margin-top: 30px;
+  padding: 12px 25px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.download-button:hover {
+  background-color: #45a049;
+}
+
+/* Certificate Heading */
+.certificate-heading {
+  font-family: 'Georgia', serif;
+  font-size: 28px;
+  margin-bottom: 40px;
+  color: #4CAF50;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 10px;  /* Reduced padding on smaller screens */
+  }
+
+  .level-badge-container {
+    flex-direction: column;  /* Stack badges vertically on mobile */
+  }
+
+  .level-badge-card {
+    padding: 20px;  /* Adjust padding for smaller devices */
+    width: 100%;  /* Ensure the card fits the screen width */
+  }
+
+  .certificate-content {
+    width: 90%;  /* Make the certificate content more mobile-friendly */
+  }
+
+  .eco-points {
+    font-size: 22px;  /* Reduced font size for smaller screens */
+    padding: 6px 12px;
+  }
+
+  .profile-heading {
+    font-size: 20px;  /* Reduced font size for smaller screens */
+  }
+
+  .download-button {
+    padding: 10px 20px;
+    font-size: 16px;
+  }
+}

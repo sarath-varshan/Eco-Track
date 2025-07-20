@@ -1,0 +1,164 @@
+/* Landing Page */
+.landing-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(to right, #388e3c, #2e7d32); /* Darker eco gradient */
+  padding: 0 16px;
+  overflow: hidden;
+}
+
+/* Background Image */
+.background-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('https://www.w3schools.com/w3images/forest.jpg'); /* Eco-friendly background */
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.5) blur(8px); /* Darkened background for contrast */
+  z-index: -2;
+}
+
+/* Overlay for better text visibility */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5); /* Darker overlay for better contrast */
+  z-index: -1;
+}
+
+/* Card Container */
+.card {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px); /* Soft frosted effect */
+  border: 1px solid rgba(255, 255, 255, 0.6); /* Light border for definition */
+  border-radius: 16px;
+  padding: 3rem 2rem;
+  max-width: 850px;
+  text-align: center;
+  animation: fade-in 1.5s ease-out forwards;
+  z-index: 1;
+  color: #333; /* Dark text color for better readability */
+}
+
+/* Title */
+.title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #fff; /* White for maximum contrast */
+  text-shadow: 3px 3px 15px rgba(0, 0, 0, 0.8); /* Darker shadow for visibility */
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Highlight Text */
+.highlight {
+  color: #ffcc00; /* Bright yellow for emphasis */
+}
+
+/* Description */
+.description {
+  font-size: 1.25rem;
+  font-weight: 300;
+  margin-bottom: 2rem;
+  color: rgba(255, 255, 255, 0.9); /* Light gray for text */
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Get Started Button */
+.get-started-btn {
+  background-color: #ffcc00; /* Bright yellow button */
+  color: #333; /* Dark text for contrast */
+  font-size: 1.25rem;
+  padding: 14px 36px;
+  border-radius: 50px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+  margin-top: 2rem;
+  font-family: 'Roboto', sans-serif;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+}
+
+.get-started-btn:hover {
+  background-color: #fbbd00; /* Lighter yellow on hover */
+  transform: scale(1.1);
+}
+
+/* Features Section */
+.features {
+  margin-top: 2.5rem;
+  text-align: left;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Feature Item */
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.feature-item strong {
+  font-weight: 600;
+  color: #ffcc00; /* Bright yellow for feature headings */
+}
+
+/* Animations */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .card {
+    padding: 2rem;
+  }
+
+  .title {
+    font-size: 2.5rem;
+  }
+
+  .description {
+    font-size: 1.125rem;
+  }
+
+  .get-started-btn {
+    font-size: 1.125rem;
+    padding: 12px 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 1.5rem;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .description {
+    font-size: 1rem;
+  }
+
+  .get-started-btn {
+    font-size: 1rem;
+    padding: 10px 24px;
+  }
+}

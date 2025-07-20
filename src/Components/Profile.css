@@ -1,0 +1,89 @@
+/* Profile Container */
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 40px;
+  padding: 0 16px;
+  height: 100vh; /* Full screen height */
+  background: linear-gradient(135deg, #e0f7fa, #b2dfdb, #a5d6a7, #81c784); /* Eco-themed gradient */
+  animation: fadeIn 1s ease-out;
+}
+
+/* Profile Card */
+.profile-card {
+  background-color: white;
+  box-shadow: 0 8px 16px rgba(56, 142, 60, 0.2); /* Green shadow */
+  padding: 32px;
+  border-radius: 16px;
+  max-width: 450px;
+  width: 100%;
+  text-align: center;
+  transform: scale(0.95);
+  animation: cardZoom 0.5s ease-in-out forwards;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+/* Profile Image */
+.profile-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 5px solid #388e3c; /* Deep green border */
+  box-shadow: 0 4px 8px rgba(56, 142, 60, 0.3); /* Soft green shadow */
+  transition: transform 0.3s ease;
+}
+
+.profile-image:hover {
+  transform: scale(1.1); /* Zoom effect on hover */
+}
+
+/* Profile Name */
+.profile-name {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #2e7d32; /* Strong eco green */
+  letter-spacing: 1px;
+  text-transform: capitalize;
+}
+
+/* Profile Email */
+.profile-email {
+  color: #4e6e58; /* Muted green-gray */
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* Profile Message */
+.profile-message {
+  font-size: 16px;
+  color: #00796b; /* Teal/greenish */
+  font-weight: 600;
+}
+
+/* Hover effect for profile card */
+.profile-card:hover {
+  box-shadow: 0 16px 32px rgba(56, 142, 60, 0.3);
+  transform: scale(1.02); /* Slight zoom on hover */
+}
+
+/* Text Alignment */
+.text-center {
+  text-align: center;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes cardZoom {
+  0% { transform: scale(0.95); }
+  100% { transform: scale(1); }
+}

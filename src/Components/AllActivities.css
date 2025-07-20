@@ -1,0 +1,36 @@
+.all-activities-container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background: #f0f9f1;
+    border-radius: 10px;
+  }
+  
+  .heading {
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .search-input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 1.5rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  
+  .activities-list {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .activity-item {
+    background: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  

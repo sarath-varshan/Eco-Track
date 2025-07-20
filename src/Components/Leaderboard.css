@@ -1,0 +1,136 @@
+/* Leaderboard Container */
+.leaderboard-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;  /* Adjusted alignment */
+  min-height: 100vh;
+  background-color: #f0fdfa;
+  padding: 15px;  /* Further reduced padding */
+}
+
+/* Leaderboard Card */
+.leaderboard-card {
+  background-color: white;
+  border-radius: 10px;  /* Reduced border radius */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 700px;  /* Reduced max width */
+  padding: 15px;  /* Further reduced padding */
+}
+
+/* Title */
+.leaderboard-title {
+  font-size: 1.6rem;  /* Further reduced font size */
+  font-weight: 600;  /* Reduced font weight */
+  text-align: center;
+  color: #2d6a4f;
+  margin-bottom: 20px;  /* Further reduced margin */
+}
+
+/* Table Container */
+.table-container {
+  overflow-x: auto;
+}
+
+/* Table */
+.leaderboard-table {
+  width: 100%;
+  border-spacing: 6px;  /* Further reduced spacing */
+  text-align: center;
+  border-collapse: separate;
+}
+
+/* Table Header */
+.table-header {
+  background: linear-gradient(to right, #68d391, #38a169);
+  color: white;
+  font-size: 0.9rem;  /* Further reduced font size */
+}
+
+.table-header th {
+  padding: 10px;  /* Further reduced padding */
+}
+
+/* User Row */
+.user-row {
+  background-color: #ffffff;
+  border-radius: 6px;  /* Further reduced border radius */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+/* Hover Effect */
+.user-row:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Rank, User, Badge, Points */
+.rank, .user, .badge, .points {
+  padding: 8px;  /* Further reduced padding */
+  font-size: 0.9rem;  /* Further reduced font size */
+}
+
+/* User Info */
+.user-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;  /* Further reduced gap */
+}
+
+/* User Photo */
+.user-photo {
+  width: 25px;  /* Further reduced size */
+  height: 25px;  /* Further reduced size */
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #38a169;
+}
+
+/* User Photo Placeholder */
+.user-photo-placeholder {
+  width: 25px;  /* Further reduced size */
+  height: 25px;  /* Further reduced size */
+  border-radius: 50%;
+  background-color: #38a169;
+  color: white;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* User Name */
+.user-name {
+  font-size: 0.9rem;  /* Further reduced font size */
+}
+
+/* Badge */
+/* Badge */
+/* Badge */
+/* Badge */
+.badge {
+  font-weight: 600;
+  color: #38a169;
+  font-size: 1rem;  /* Increased font size for better visibility */
+  padding: 5px 8px;  /* Adjusted padding */
+  border-radius: 10px;
+  background-color: #e8f9e6;
+  text-transform: capitalize;
+}
+
+
+
+
+/* Points */
+.points {
+  font-weight: 700;
+  color: #2d6a4f;
+}
+
+/* No Users Placeholder */
+.no-users {
+  padding: 8px;  /* Further reduced padding */
+  font-style: italic;
+  color: #6b7280;
+}

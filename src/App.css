@@ -1,0 +1,191 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* Container Layout */
+.container {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Responsive Form & Dashboard */
+form, .dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Responsive Chart */
+.chart {
+  overflow-x: auto;
+}
+
+/* Badge styling */
+.badge {
+  padding: 10px;
+  background-color: #e0ffe0;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+/* Responsive tweaks for smaller screens */
+@media screen and (max-width: 600px) {
+  .container {
+    padding: 10px;
+  }
+
+  h2, h3 {
+    font-size: 1rem;
+  }
+
+  button {
+    padding: 10px;
+    font-size: 1rem;
+  }
+
+  .badge {
+    font-size: 1rem;
+  }
+}
+/* Default Light Theme */
+.app.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* Dark Theme */
+.app.dark {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* Buttons */
+.theme-btn, .logout-btn {
+  margin: 10px 10px 20px 0;
+  padding: 8px 14px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.theme-btn:hover, .logout-btn:hover {
+  background-color: #45a049;
+}
+
+/* Make inputs adapt to theme */
+input, select {
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+
+.app.dark input,
+.app.dark select {
+  background-color: #333;
+  color: white;
+  border: 1px solid #555;
+}
+.user-profile {
+  background-color: #f2f2f2;
+  padding: 16px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.app.dark .user-profile {
+  background-color: #2a2a2a;
+  color: white;
+}
+.nav {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-weight: bold;
+  color: #4a90e2;
+}
+.nav-link {
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  color: green;
+}
+/* src/App.css or src/EcoNewsFeed.css */
+.eco-news-feed {
+  padding: 20px;
+  background-color: #f0f8ff;
+  border-radius: 8px;
+}
+
+.eco-news-feed h2 {
+  text-align: center;
+  color: #2d3e50;
+}
+
+.eco-news-item {
+  margin-bottom: 15px;
+}
+
+.eco-news-item h3 {
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.eco-news-item p {
+  font-size: 1rem;
+  color: #666;
+}
+
+.eco-news-item a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.eco-news-item a:hover {
+  color: #009688;
+}
+

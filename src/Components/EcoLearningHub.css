@@ -1,0 +1,45 @@
+/* EcoLearningHub.css */
+.eco-learning-hub {
+    padding: 20px;
+  }
+  
+  .course-list, .lesson-list {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .course-item, .lesson-item {
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #f0f0f0;
+    cursor: pointer;
+  }
+  
+  .course-item:hover, .lesson-item:hover {
+    background-color: #d0f0d0;
+  }
+  
+  .lesson-detail {
+    margin-top: 20px;
+  }
+  
+  .quiz-section {
+    margin-top: 20px;
+  }
+  
+  .quiz-question {
+    margin-bottom: 10px;
+  }
+  
+  button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #45a049;
+  }
+  

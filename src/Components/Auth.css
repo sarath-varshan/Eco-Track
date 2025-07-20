@@ -1,0 +1,142 @@
+/* Main Container */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1599221487922-2a3132e6e635?crop=entropy&cs=tinysrgb&fit=max&ixid=MnwzNjUyOXwwfDF8c2VhcmNofDJ8fGdyZWVuJTIwZm9yZXN0fGVufDB8fHx8fDE2NjAyMTYyODQ&ixlib=rb-1.2.1&q=80&w=1080') no-repeat center center fixed; /* Green forest background */
+  background-size: cover;
+  padding: 0 16px;
+  animation: fadeIn 1s ease-out;
+  position: relative;
+}
+
+/* Overlay for better contrast on background */
+.auth-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4); /* Dark overlay for readability */
+  z-index: -1;
+}
+
+/* Card Style */
+.auth-card {
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  max-width: 450px;
+  width: 100%;
+  text-align: center;
+  transform: scale(0.95);
+  animation: cardZoom 0.5s ease-in-out forwards;
+  backdrop-filter: blur(10px); /* Add blur effect for a more frosted glass feel */
+}
+
+/* Form Title */
+.auth-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  color: #4CAF50; /* EcoTrack Green */
+}
+
+/* Error Message */
+.error-message {
+  color: #e74c3c;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+/* Form Fields */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.input-field {
+  padding: 12px;
+  border: 1px solid #4CAF50;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.input-field:focus {
+  border-color: #388E3C; /* Darker Green */
+}
+
+/* Submit Button */
+.submit-button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+  background-color: #388E3C; /* Darker Green */
+}
+
+/* Google Sign-In Button */
+.google-signin {
+  margin-top: 16px;
+}
+
+.google-button {
+  background-color: #4285f4;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.google-button:hover {
+  background-color: #357ae8;
+}
+
+/* Switch Authentication Text */
+.switch-auth {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #007bff;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.switch-auth:hover {
+  color: #0056b3;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cardZoom {
+  0% {
+    transform: scale(0.95);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
