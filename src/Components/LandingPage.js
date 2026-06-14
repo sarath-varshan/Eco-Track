@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import "./LandingPage.css"; // Make sure to create this CSS file and link it to the component
+import "./LandingPage.css"; 
 
 function LandingPage() {
   return (
